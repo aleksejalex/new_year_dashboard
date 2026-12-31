@@ -1,4 +1,5 @@
 # New Year dashboard 2026 → 2027
+[![Tests](https://github.com/aleksejalex/new_year_dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/aleksejalex/new_year_dashboard/actions/workflows/tests.yml)
 
 A full-screen countdown for a small laptop in a big room. Built for a ThinkPad X220 (1366×768) with Linux Mint.
 

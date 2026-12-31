@@ -42,6 +42,7 @@ A full-screen New Year dashboard for a ThinkPad X220: 1366×768 TN screen, weak 
 | `tools/build_snow_grid.py` | Makes `static/data/snowgrid.json`, the points where the server asks for snowfall |
 | `tools/build_map.py` | Makes `static/data/map.json` and `cities.json` |
 | `tests/` | Backend tests |
+| `.github/workflows/tests.yml` | GitHub runs the tests on Linux and Windows after every push and starts the launcher once |
 
 ## Rules for the code
 - The page must run without internet and without the server once it is loaded.

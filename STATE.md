@@ -40,6 +40,7 @@ Last update: 31 December 2026.
 | 31 Dec | At least 30 stories, in all languages | done: 32, each with a source link checked on 31 December |
 | 31 Dec | QR code in the terminal, dashboard on phones and iPads in the same network | done, real phone test open |
 | 31 Dec | Ready for a public repository: no personal data, clear licences | done |
+| 31 Dec | GitHub Action | done: tests on every push. No website is published, the services do not allow it |
 | later | French | not started |
 | later | Music or sounds at midnight | not started |
 

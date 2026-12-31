@@ -1,0 +1,56 @@
+# Runs after every push and for every suggested change. It only reads the code: no secrets, no publishing.
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tests:
+    name: Python ${{ matrix.python }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, python: "3.9" }
+          - { os: ubuntu-latest, python: "3.14" }
+          - { os: windows-latest, python: "3.14" }
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests, without internet
+        run: python -m unittest discover tests
+  start:
+    name: Launcher and page
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Every script can be read
+        run: |
+          bash -n start.sh
+          for f in static/js/*.js static/i18n/*.js; do cp "$f" /tmp/check.mjs; node --check /tmp/check.mjs || { echo "problem in $f"; exit 1; }; done
+          for f in static/data/*.json static/scenes/*.json static/tree/*.json; do python3 -m json.tool "$f" > /dev/null || { echo "problem in $f"; exit 1; }; done
+      - name: The launcher starts the dashboard and stops it again
+        run: |
+          bash start.sh --offline --no-phones > start.log 2>&1 &
+          launcher=$!
+          for i in $(seq 30); do grep -q "Ctrl+C stops" start.log && break; sleep 1; done
+          cat start.log
+          for page in "" js/app.js voice/en/happy.ogg api/state; do curl -fsS -o /dev/null "http://localhost:2027/$page"; done
+          kill -TERM $launcher
+          sleep 3
+          if curl -s -o /dev/null http://localhost:2027/; then echo "The server is still running"; exit 1; fi
