@@ -1,0 +1,30 @@
+{"en": [
+ {"title": "Somewhere on Earth, someone is already celebrating the New Year", "source": "Happy facts", "kind": "fact"},
+ {"title": "In Spain, people eat twelve grapes at midnight, one for each chime of the clock", "source": "New Year traditions", "kind": "fact"},
+ {"title": "In Japan, temple bells ring 108 times to welcome the New Year", "source": "New Year traditions", "kind": "fact"},
+ {"title": "In Denmark, friends jump off chairs together to leap into the New Year", "source": "New Year traditions", "kind": "fact"},
+ {"title": "In Brazil, people dress in white and jump over seven waves for good luck", "source": "New Year traditions", "kind": "fact"},
+ {"title": "In Greece, a coin is baked into the New Year cake and brings luck to whoever finds it", "source": "New Year traditions", "kind": "fact"},
+ {"title": "In Scotland, the first guest through the door after midnight brings the year's luck", "source": "New Year traditions", "kind": "fact"},
+ {"title": "The New Year takes 26 hours to travel around the whole world", "source": "Happy facts", "kind": "fact"}
+],
+"cs": [
+ {"title": "Někde na Zemi už právě teď slaví Nový rok", "source": "Zajímavosti", "kind": "fact"},
+ {"title": "Ve Španělsku se o půlnoci jí dvanáct kuliček vína, jedna na každý úder hodin", "source": "Novoroční zvyky", "kind": "fact"},
+ {"title": "V Japonsku vítá nový rok 108 úderů chrámových zvonů", "source": "Novoroční zvyky", "kind": "fact"},
+ {"title": "V Dánsku přátelé společně skáčou ze židlí rovnou do nového roku", "source": "Novoroční zvyky", "kind": "fact"},
+ {"title": "V Brazílii se lidé oblékají do bílé a pro štěstí přeskakují sedm vln", "source": "Novoroční zvyky", "kind": "fact"},
+ {"title": "V Řecku se do novoročního koláče zapéká mince a přináší štěstí tomu, kdo ji najde", "source": "Novoroční zvyky", "kind": "fact"},
+ {"title": "Ve Skotsku přináší štěstí první host, který po půlnoci překročí práh", "source": "Novoroční zvyky", "kind": "fact"},
+ {"title": "Nový rok obejde celý svět za 26 hodin", "source": "Zajímavosti", "kind": "fact"}
+],
+"ru": [
+ {"title": "Где-то на Земле уже прямо сейчас встречают Новый год", "source": "Интересные факты", "kind": "fact"},
+ {"title": "В Испании в полночь съедают двенадцать виноградин — по одной на каждый удар часов", "source": "Новогодние традиции", "kind": "fact"},
+ {"title": "В Японии Новый год встречают 108 ударами храмовых колоколов", "source": "Новогодние традиции", "kind": "fact"},
+ {"title": "В Дании друзья вместе прыгают со стульев прямо в Новый год", "source": "Новогодние традиции", "kind": "fact"},
+ {"title": "В Бразилии одеваются в белое и на счастье перепрыгивают через семь волн", "source": "Новогодние традиции", "kind": "fact"},
+ {"title": "В Греции в новогодний пирог запекают монету: кому она достанется, тому повезёт", "source": "Новогодние традиции", "kind": "fact"},
+ {"title": "В Шотландии удачу приносит первый гость, переступивший порог после полуночи", "source": "Новогодние традиции", "kind": "fact"},
+ {"title": "Новый год обходит всю Землю за 26 часов", "source": "Интересные факты", "kind": "fact"}
+]}
