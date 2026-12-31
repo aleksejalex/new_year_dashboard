@@ -3,6 +3,19 @@
 
 A full-screen countdown for a small laptop in a big room. Built for a ThinkPad X220 (1366×768) with Linux Mint.
 
+![Midnight: fireworks over a snowy forest and the year 2027 in lights](docs/midnight.jpg)
+
+| | |
+|---|---|
+| ![Countdown in amber squares on black](docs/countdown.jpg) | ![Christmas tree in 3D with a good story of 2026](docs/tree.jpg) |
+| **Countdown** | **Christmas tree** with 32 good stories of 2026 |
+| ![World map with day, night and the time zones already in 2027](docs/map.jpg) | ![The map at the moment Japan reaches 2027](docs/japan.jpg) |
+| **World map** with real daylight, night and snow | **Midnight moments:** Japan has just reached 2027 |
+
+<img src="docs/phone.jpg" width="240" alt="The Christmas tree on a phone">
+
+On phones and tablets in the same network it has its own upright layout.
+
 ## Start
 ```bash
 bash start.sh

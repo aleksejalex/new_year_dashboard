@@ -23,6 +23,7 @@ All names and trademarks belong to their owners.
 | English phrases in `static/voice/en/` | Computer voice [LJSpeech](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/high), trained on the [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) by Keith Ito and Linda Johnson | Public domain |
 | Czech phrases in `static/voice/cs/` | Computer voice [Kasandra](https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/kasandra/medium) by Ondřej Šimek | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Russian phrases in `static/voice/ru/` | Computer voice [Natasha](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/natasha/medium), trained on the [SOVA Dataset](https://github.com/sovaai/sova-dataset) by Virtual Assistant, LLC, and on Hi-Fi TTS (LibriVox) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Screenshots in `docs/` | This project. They show NASA map pictures and weather data from [Open-Meteo.com](https://open-meteo.com) (CC BY 4.0) | As listed above and below |
 | Stories of the year in `static/data/achievements.json` | Own short summaries of public facts, each with a link to its source | GPL, like the code. The linked articles belong to their publishers |
 
 ## Fetched while the program runs
