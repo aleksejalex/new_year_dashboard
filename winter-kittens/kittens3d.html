@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kittens build a snowcat</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #070d1c; color: #fff6e8; font-family: "Palatino Linotype", Palatino, "URW Palladio L", P052, Georgia, serif; }
+  body.idle { cursor: none; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.6s; }
+  body.ready canvas { opacity: 1; }
+  #words { position: fixed; left: 3.4vw; top: 4.4vh; pointer-events: none; text-shadow: 0 1px 12px #0008; }
+  #clock { font-size: clamp(2.2rem, 7.4vh, 6rem); line-height: 1; letter-spacing: -.02em; font-variant-numeric: lining-nums tabular-nums; }
+  #date { font-size: clamp(1rem, 2.6vh, 1.9rem); margin-top: .5em; font-variant-numeric: lining-nums; } #wish { font-size: clamp(.95rem, 2.2vh, 1.6rem); margin-top: .15em; font-style: italic; opacity: .85; }
+  body.quiet #words { display: none; }
+  #bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; width: max-content; max-width: calc(100vw - 16px); padding: 6px; border-radius: 14px; background: #0c1626e8; transition: opacity .4s; }
+  body.idle #bar:not(:focus-within) { opacity: 0; pointer-events: none; }
+  button, #bar a { font: 16px/42px system-ui, "Segoe UI", sans-serif; color: inherit; background: none; border: 0; border-radius: 9px; padding: 0 13px; cursor: pointer; text-decoration: none; }
+  button:hover, #bar a:hover { background: #ffffff1c; } button:focus-visible, #bar a:focus-visible { outline: 2px solid #ffbe73; } button[aria-pressed="true"] { background: #ffbe73; color: #1d1a22; }
+  .gap { width: 1px; background: #ffffff33; margin: 8px 5px; }
+  #diag { position: fixed; right: 2vw; top: 3vh; margin: 0; padding: 10px 14px; border-radius: 10px; background: #0c1626d8; font: 14px/1.5 ui-monospace, Consolas, monospace; white-space: pre-wrap; max-width: 46ch; }
+  #note { position: fixed; left: 50%; top: 45%; transform: translate(-50%, -50%); max-width: 34rem; padding: 1em; text-align: center; font-size: 1.2rem; }
+</style>
+</head>
+<body>
+<canvas id="view" aria-label="Three kittens build a snowcat in falling snow"></canvas>
+<div id="words"><div id="clock"></div><div id="date"></div><div id="wish"></div></div>
+<div id="note" hidden></div>
+<pre id="diag" hidden></pre>
+<div id="bar">
+  <button data-mood="night" title="Key 1">Night</button><button data-mood="dusk" title="Key 2">Dusk</button><button data-mood="morning" title="Key 3">Morning</button><span class="gap"></span>
+  <button id="snow" title="Amount of snow (S)"></button><button id="hd" title="On: full detail. Off: less detail and 20 pictures a second, for a quieter fan (H)">HD graphics</button><button id="text" title="Show or hide the text (T)">Text</button><button id="full" title="Full screen (F)">Full screen</button><span class="gap"></span><a href="index.html">Flat version</a>
+</div>
+<script src="3d/assets.js"></script><script src="3d/gl.js"></script><script src="3d/snow.js"></script><script src="3d/kitten.js"></script><script src="3d/world.js"></script><script src="3d/story.js"></script><script src="3d/main.js"></script>
+</body>
+</html>

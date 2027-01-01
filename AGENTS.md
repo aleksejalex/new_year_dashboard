@@ -42,6 +42,7 @@ A full-screen New Year dashboard for a ThinkPad X220: 1366×768 TN screen, weak 
 | `tools/build_snow_grid.py` | Makes `static/data/snowgrid.json`, the points where the server asks for snowfall |
 | `tools/build_map.py` | Makes `static/data/map.json` and `cities.json` |
 | `docs/` | Screenshots for the README. Take them without news headlines, QR code or a home network address |
+| `winter-kittens/` | A separate page that runs all day by double click, without the server. Own [README](winter-kittens/README.md) |
 | `tests/` | Backend tests |
 | `.github/workflows/tests.yml` | GitHub runs the tests on Linux and Windows after every push and starts the launcher once |
 
@@ -59,6 +60,14 @@ A full-screen New Year dashboard for a ThinkPad X220: 1366×768 TN screen, weak 
 - Every place's midnight comes from `cities.json`. Do not replace this with the browser's time zones: they can be outdated (Cuba, 2026).
 - Text goes through `t()` and `en.js`. Text from feeds is set with `textContent`, never as HTML.
 - Shell scripts need LF line endings.
+
+## Winter kittens (`winter-kittens/`)
+- Independent of the dashboard and of midnight. It shares no code with it; do not link the two together.
+- It must start by double click: no server, no `fetch`, no ES modules, no files loaded by address. Pictures are stored as text in `3d/assets.js`.
+- The owner wants realistic 3D: real light with shadows, a slowly moving camera, simple real physics for everything. `index.html` is the older flat version.
+- The kittens build exactly three figures: snowcat, snowman with three balls, snowmouse. Keep the shapes slightly imperfect.
+- `HD graphics` (key H) off is the cool mode. Check both settings, and the lowest detail level, after a change.
+- For tests: `?build=cat|snowman|mouse`, `?end=leap|all|snowballs`, `?mood=night|dusk|morning`, `?diag`. Run `simulate(1/60)` in a loop in the console to skip ahead.
 
 ## Look
 - Fonts: Jost, mostly weights 300 to 500. IBM Plex Mono for the countdown and for measured data on the map. Countdown colour `#ffb000`.

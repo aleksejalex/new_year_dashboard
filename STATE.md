@@ -1,6 +1,6 @@
 # State of the project
 
-Last update: 31 December 2026.
+Last update: 1 January 2027.
 
 ## Now
 - All five screens, midnight moments, voices, three languages and the phone view are finished.
@@ -42,8 +42,17 @@ Last update: 31 December 2026.
 | 31 Dec | Public repository: no personal data, clear licences | done, public since 31 December 2026 |
 | 31 Dec | GitHub Action | done: tests on every push. No website is published, the services do not allow it |
 | 31 Dec | Screenshots in the README | done, in `docs/` |
+| 1 Jan | Separate page for the whole day: kittens, falling snow with real physics, realistic 3D | done, in `winter-kittens/`. X220 test open |
+| 1 Jan | Kittens: detailed house, warm light, air blur, chimney smoke, natural run, three figures, HD graphics button | done |
+| 1 Jan | Winter kittens moved into this repository as its own folder | done |
 | later | French | not started |
 | later | Music or sounds at midnight | not started |
+
+## Winter kittens
+- Tested on a Windows PC in Chrome and Firefox, at 1366×768, with simulated runs of up to 8 minutes each. Not yet tested on the X220 or for a whole day.
+- At full detail it needs about twice the graphics time of the dashboard's tree, at the lowest detail about the same. It lowers the detail by itself.
+- English only. Czech and Russian are open.
+- Open: in tall, narrow windows a very faint dotted line can show in the snow near the lower edge.
 
 ## Decisions
 - Web page plus a small Python server, not a terminal program: needed for smooth zoom, fireworks and big text.

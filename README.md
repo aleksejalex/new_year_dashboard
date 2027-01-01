@@ -50,6 +50,10 @@ Headlines follow midnight around the world. The small ↗ opens the original sto
 
 Move the mouse to see the same controls as buttons. Arrow keys do nothing in the last and first minute of the year.
 
+## Winter kittens
+A second, independent page in [winter-kittens](winter-kittens/README.md): three kittens build a snowcat, a snowman or a snowmouse in live 3D, all day long.
+Open `winter-kittens/kittens3d.html` by double click. It needs no server and no internet.
+
 ## If something fails
 | Part | Order |
 |---|---|
